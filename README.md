@@ -84,3 +84,4 @@ MODEL_NAME = 'gemma2:9b'  # Replace with your model name
 
 This project is open source and available under the MIT License.
 # task2-vibe-coding
+# task2-vibe-coding
